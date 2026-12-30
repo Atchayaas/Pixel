@@ -1,0 +1,3 @@
+import type {SVGProps} from 'react';
+const paths:Record<string,string>={arrow:'M5 12h14m-6-6 6 6-6 6',diagonal:'M7 17 17 7M7 7h10v10',menu:'M4 7h16M4 12h16M4 17h16',close:'m6 6 12 12M18 6 6 18',sun:'M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6 7 7m10 10 1.4 1.4M5.6 18.4 7 17m10-10 1.4-1.4M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z',moon:'M20.9 13.4A9 9 0 0 1 10.6 3.1 9 9 0 1 0 20.9 13.4Z',spark:'M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10Z'};
+export default function Icon({name,...props}:SVGProps<SVGSVGElement>&{name:string}){return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}><path d={paths[name]}/></svg>}
